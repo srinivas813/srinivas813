@@ -1,12 +1,16 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2d2f45,100:1a1b27&height=220&section=header&text=Rangisetty%20Srinivas&fontSize=42&fontColor=58a6ff&fontAlignY=35&desc=AI%20%26%20ML%20Engineer%20%7C%20NLP%20Enthusiast%20%7C%20Full-Stack%20Developer&descSize=18&descColor=8b949e&descAlignY=55&animation=fadeIn" width="100%" alt="header" />
-</div>
 
-<div align="center">
-  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/srinivasrangisetty/)
-  [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Srinivasrangisetty2003@gmail.com)
-  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/srinivas813)
+# 👋 Hi, I'm Rangisetty Srinivas
+
+### AI & ML Engineer | NLP Enthusiast | Full-Stack Developer
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/srinivasrangisetty/)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Srinivasrangisetty2003@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/srinivas813)
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=AI+%26+ML+Undergraduate;Aspiring+Software+%26+ML+Engineer;NLP+%7C+Full-Stack+%7C+Open+Source" alt="Typing SVG" />
 
 </div>
 
@@ -97,12 +101,12 @@ Location:   Hyderabad, India
 
 | Badge | Certification |
 |:-----:|:-------------|
-| <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white" /> | **Salesforce Certified Agentforce Specialist** |
-| <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" /> | **AWS Academy Graduate — Cloud Foundations** |
-| <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" /> | **OCI 2025 Certified Foundations Associate** |
-| <img src="https://img.shields.io/badge/NPTEL-1A73E8?style=flat-square&logo=google-scholar&logoColor=white" /> | **Data Mining** · **Foundations of Cloud Computing** |
-| <img src="https://img.shields.io/badge/Great%20Learning-00C853?style=white" /> | **Introduction to NLP** |
-| <img src="https://img.shields.io/badge/Wadhwani-6A1B9A?style=flat-square&logoColor=white" /> | **Employability Skills — JobReady** |
+| ![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white) | **Salesforce Certified Agentforce Specialist** |
+| ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) | **AWS Academy Graduate — Cloud Foundations** |
+| ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) | **OCI 2025 Certified Foundations Associate** |
+| ![NPTEL](https://img.shields.io/badge/NPTEL-1A73E8?style=flat-square&logoColor=white) | **Data Mining · Foundations of Cloud Computing** |
+| ![Great Learning](https://img.shields.io/badge/Great%20Learning-00C853?style=flat-square&logoColor=white) | **Introduction to NLP** |
+| ![Wadhwani](https://img.shields.io/badge/Wadhwani-6A1B9A?style=flat-square&logoColor=white) | **Employability Skills — JobReady** |
 
 </div>
 
@@ -136,9 +140,5 @@ Software Engineering          ████████████████�
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=srinivas813&style=for-the-badge&color=0d1117&labelColor=0d1117&label=PROFILE+VIEWS" />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2d2f45,100:1a1b27&height=120&section=footer" width="100%" />
+  <img src="https://komarev.com/ghpvc/?username=srinivas813&style=for-the-badge&color=58a6ff&labelColor=0d1117&label=PROFILE+VIEWS" />
 </div>
