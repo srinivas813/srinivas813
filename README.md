@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0d1117&height=220&section=header&text=Rangisetty%20Srinivas&fontSize=42&fontColor=58a6ff&fontAlignY=35&desc=AI%20&%20ML%20Engineer%20%7C%20NLP%20Enthusiast%20%7C%20Full-Stack%20Developer&descSize=18&descColor=8b949e&descAlignY=55&animation=fadeIn" width="100%" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2d2f45,100:1a1b27&height=220&section=header&text=Rangisetty%20Srinivas&fontSize=42&fontColor=58a6ff&fontAlignY=35&desc=AI%20%26%20ML%20Engineer%20%7C%20NLP%20Enthusiast%20%7C%20Full-Stack%20Developer&descSize=18&descColor=8b949e&descAlignY=55&animation=fadeIn" width="100%" alt="header" />
 </div>
 
 <div align="center">
@@ -101,7 +101,7 @@ Location:   Hyderabad, India
 | <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" /> | **AWS Academy Graduate — Cloud Foundations** |
 | <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" /> | **OCI 2025 Certified Foundations Associate** |
 | <img src="https://img.shields.io/badge/NPTEL-1A73E8?style=flat-square&logo=google-scholar&logoColor=white" /> | **Data Mining** · **Foundations of Cloud Computing** |
-| <img src="https://img.shields.io/badge/Great%20Learning-00C853?style=flat-square&logoColor=white" /> | **Introduction to NLP** |
+| <img src="https://img.shields.io/badge/Great%20Learning-00C853?style=white" /> | **Introduction to NLP** |
 | <img src="https://img.shields.io/badge/Wadhwani-6A1B9A?style=flat-square&logoColor=white" /> | **Employability Skills — JobReady** |
 
 </div>
@@ -140,5 +140,5 @@ Software Engineering          ████████████████�
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0d1117&height=120&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2d2f45,100:1a1b27&height=120&section=footer" width="100%" />
 </div>
