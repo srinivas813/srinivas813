@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0d1117&height=220&section=header&text=Rangisetty%20Srinivas&fontSize=42&fontColor=58a6ff&fontAlignY=35&desc=AI%20%26%20ML%20Engineer%20%7C%20NLP%20Enthusiast%20%7C%20Full-Stack%20Developer&descSize=18&descColor=8b949e&descAlignY=55&animation=fadeIn" width="100%" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:1a1b27,100:0d1117&amp;height=220&amp;section=header&amp;text=Rangisetty%20Srinivas&amp;fontSize=42&amp;fontColor=58a6ff&amp;fontAlignY=35&amp;desc=AI%20%26%20ML%20Engineer%20%7C%20NLP%20Enthusiast%20%7C%20Full-Stack%20Developer&amp;descSize=18&amp;descColor=8b949e&amp;descAlignY=55&amp;animation=fadeIn" width="100%" alt="header" />
 </div>
 
 <div align="center">
@@ -97,12 +97,12 @@ Location:   Hyderabad, India
 
 | Badge | Certification |
 |:-----:|:-------------|
-| <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white" /> | **Salesforce Certified Agentforce Specialist** |
-| <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" /> | **AWS Academy Graduate — Cloud Foundations** |
-| <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" /> | **OCI 2025 Certified Foundations Associate** |
-| <img src="https://img.shields.io/badge/NPTEL-1A73E8?style=flat-square&logo=google-scholar&logoColor=white" /> | **Data Mining** · **Foundations of Cloud Computing** |
-| <img src="https://img.shields.io/badge/Great%20Learning-00C853?style=flat-square&logoColor=white" /> | **Introduction to NLP** |
-| <img src="https://img.shields.io/badge/Wadhwani-6A1B9A?style=flat-square&logoColor=white" /> | **Employability Skills — JobReady** |
+| <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&amp;logo=salesforce&amp;logoColor=white" /> | **Salesforce Certified Agentforce Specialist** |
+| <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&amp;logo=amazonwebservices&amp;logoColor=white" /> | **AWS Academy Graduate — Cloud Foundations** |
+| <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&amp;logo=oracle&amp;logoColor=white" /> | **OCI 2025 Certified Foundations Associate** |
+| <img src="https://img.shields.io/badge/NPTEL-1A73E8?style=flat-square&amp;logo=google-scholar&amp;logoColor=white" /> | **Data Mining** · **Foundations of Cloud Computing** |
+| <img src="https://img.shields.io/badge/Great%20Learning-00C853?style=flat-square&amp;logoColor=white" /> | **Introduction to NLP** |
+| <img src="https://img.shields.io/badge/Wadhwani-6A1B9A?style=flat-square&amp;logoColor=white" /> | **Employability Skills — JobReady** |
 
 </div>
 
@@ -125,20 +125,20 @@ Software Engineering          ████████████████�
 ## 📈 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=srinivas813&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" height="170" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=srinivas813&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=srinivas813&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;icon_color=58a6ff&amp;text_color=c9d1d9" height="170" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=srinivas813&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0d1117&amp;stroke=30363d&amp;ring=58a6ff&amp;fire=58a6ff&amp;currStreakLabel=58a6ff" height="170" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=srinivas813&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=srinivas813&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9" height="150" />
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=srinivas813&style=for-the-badge&color=0d1117&labelColor=0d1117&label=PROFILE+VIEWS" />
+  <img src="https://komarev.com/ghpvc/?username=srinivas813&amp;style=for-the-badge&amp;color=0d1117&amp;labelColor=0d1117&amp;label=PROFILE+VIEWS" />
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0d1117&height=120&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:1a1b27,100:0d1117&amp;height=120&amp;section=footer" width="100%" />
 </div>
